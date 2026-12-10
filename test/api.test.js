@@ -7,7 +7,7 @@ const { findSubject, reserveSlot } = require('../api');
 
 test('findSubject returns the subject when the code exists', () => {
   const subject = findSubject('ITS120P');
-  assert.strictEqual(subject.title, 'Something else');
+  assert.strictEqual(subject.title, 'Application Development');
 });
 
 test('findSubject returns null when the code does not exist', () => {
