@@ -1,0 +1,8 @@
+{
+  "name": "enrollqueue-api",
+  "version": "1.0.0",
+  "description": "ITS120P Machine Problem 2 - EnrollQueue API",
+  "scripts": {
+    "test": "node --test"
+  }
+}
